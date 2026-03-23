@@ -4,9 +4,10 @@ export const navbar = StyleSheet.create({
     navbarConteiner: {
         justifyContent: "center",
         padding: 20,
-        backgroundColor: "black",
+        backgroundImage: 'linear-gradient(to right, #e4f1e8, #b2c0b6)',
         height: 90,
-        width: "100%"
+        
+        width: "100%",
     },
     textPattern: {
         position: "absolute",
@@ -16,7 +17,7 @@ export const navbar = StyleSheet.create({
     },
     conteinerEmoji:{
         marginLeft: "auto",
-        textAlign: "center"
+       
     },
     iconeCart:{
         fontSize: 30,
