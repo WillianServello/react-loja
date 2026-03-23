@@ -9,7 +9,6 @@ export default function Index() {
 
   return (
     <View style={[ pages.Pages,{ marginLeft: isMobile ? 0 : 120 }]}>
-
       <View style={pages.conteinerText}>
         <Text style={[pages.textoPages, isMobile ? {marginLeft: 50} : {marginLeft: 10},
                                         isMobile ? {fontSize: 20} : {}              
@@ -18,26 +17,18 @@ export default function Index() {
         </Text>
       </View>
 
-
       <View style={pages.conteinerPages}>
-        <View style={[
-          pages.conteinerCard,
-          isMobile ? pages.column : pages.row,
-        ]}>
+        <View style={[pages.conteinerCard, isMobile ? pages.column : pages.row,]}>
 
-         <TouchableOpacity onPress={() => router.push("/pages/venda")}>
-          <View style={[pages.card,isMobile ? pages.cardMobile : pages.cardWeb]} > 
-          
-              <Entypo name="shopping-bag" size={32} color="black" />
-                              
-              <Text style={{ color: "black", fontSize: 20, fontFamily: "roboto" }}>Venda</Text>
+          <TouchableOpacity onPress={() => router.push("/pages/venda")}>
+            <View style={[pages.card,isMobile ? pages.cardMobile : pages.cardWeb]} > 
             
-          </View>
-        </TouchableOpacity>
-
-       
-        
-
+                <Entypo name="shopping-bag" size={32} color="black" />
+                                
+                <Text style={{ color: "black", fontSize: 20, fontFamily: "roboto" }}>Venda</Text>
+              
+            </View>
+          </TouchableOpacity>
         </View>
       </View>
     </View>

@@ -5,7 +5,7 @@ export const navbar = StyleSheet.create({
         justifyContent: "center",
         padding: 20,
         backgroundImage: 'linear-gradient(to right, #e4f1e8, #b2c0b6)',
-        height: 90,
+        height: 100,
         
         width: "100%",
     },
@@ -19,6 +19,7 @@ export const navbar = StyleSheet.create({
         marginLeft: "auto",
        
     },
+
     iconeCart:{
         fontSize: 30,
     }

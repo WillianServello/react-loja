@@ -1,7 +1,8 @@
 import { Stack } from "expo-router";
 import { useWindowDimensions, View } from "react-native";
-import Navbar from "../Partials/_Navbar";
-import Sidebar from "../Partials/_Sidebar";
+import Navbar from "../app/Partials/_Navbar";
+import Sidebar from "../app/Partials/_Sidebar";
+import { CartProvider } from "../context/CardContext";
 
 
 export default function Layout() {
@@ -9,17 +10,18 @@ export default function Layout() {
   const isMobile = width < 768;
 
   return (
-    <View style={{ flex: 1, backgroundColor: "#8f9691" }}>
-      <Navbar />
+    <CartProvider>
+      <View style={{ flex: 1, backgroundColor: "#8f9691" }}>
+        <Navbar />
 
-      <Stack
-        screenOptions={{
-          headerShown: false,
-        }}
-      />
+        <Stack
+          screenOptions={{
+            headerShown: false,
+          }}
+        />
 
-      {/* 👇 Só a sidebar desaparece */}
-      {!isMobile && <Sidebar />}
-    </View>
+        {!isMobile && <Sidebar />}
+      </View>
+    </CartProvider>
   );
 }

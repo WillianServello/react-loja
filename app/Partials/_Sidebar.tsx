@@ -4,7 +4,7 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import { useRouter } from 'expo-router';
 import { useState } from 'react';
 import { Text, TouchableOpacity, useWindowDimensions, View } from "react-native";
-import { sidebar } from "../wwwroot/css/Layout/sidebar";
+import { sidebar } from "../../wwwroot/css/Layout/sidebar";
 
 export default function Sidebar() {
     const router = useRouter();

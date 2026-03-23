@@ -1,6 +1,7 @@
 export const produtos = [
  {  
     id: '1', 
+    by: 'TREASURE SERIES',
     nome: 'RUFFNECK BROTHERS',
     preco: 129,
     estilo: 'minimal/deep-tech',
@@ -11,6 +12,7 @@ export const produtos = [
 
  { 
     id: '2', 
+    by: 'TREASURE SERIES',
     nome: 'MAKE MY DAY', 
     preco: 70, 
     estilo: 'minimal/deep-tech',
@@ -20,6 +22,7 @@ export const produtos = [
 },
  { 
     id: '3', 
+    by: 'TREASURE SERIES',
     nome: 'SO GROOVY', 
     preco: 59,
     estilo: 'minimal/deep-tech',
