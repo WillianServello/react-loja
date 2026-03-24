@@ -9,12 +9,12 @@ import { pages } from "../../wwwroot/css/Pattern/pages";
 
 
 export default function Produto() {
-  const { width } = useWindowDimensions();
+  const { width } = useWindowDimensions(); 
   const isMobile = width < 768;
-  const params = useLocalSearchParams();
+  const params = useLocalSearchParams(); //jair du mal
   const id = Array.isArray(params.id) ? params.id[0] : params.id;
  
-  const { addToCart } = useContext(CartContext); 
+  const { addToCart } = useContext(CartContext);  //jair du mal
   const produto = produtos.find(p => p.id === id);
 
  

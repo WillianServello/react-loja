@@ -11,7 +11,7 @@ export default function Carrinho() {
 
   const { cart, total } = useContext(CartContext);
 
-  const lastAdded = useRef<any>(null);
+  const lastAdded = useRef<any>(null); //jair du mal
   const [last, setLast] = useState<any>(null);
   useEffect(() => {
     if (cart.length > 0) {
